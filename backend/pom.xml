@@ -22,7 +22,7 @@
         <bucket4j.version>8.21.0</bucket4j.version>
         <greenmail.version>2.1.14</greenmail.version>
         <pdfbox.version>3.0.8</pdfbox.version>
-        <tika.version>3.3.3</tika.version>
+        <tika.version>4.2.0</tika.version>
         <cloudinary.version>2.5.0</cloudinary.version>
         <dnsjava.version>3.6.5</dnsjava.version>
         <guava.version>33.7.2-jre</guava.version>
